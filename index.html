@@ -1,9 +1,103 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Digital Pro | Soluciones digitales e invitaciones</title><meta name="description" content="Soluciones digitales para empresas e invitaciones virtuales interactivas. Explora nuestro trabajo y contacta a Digital Pro."><meta name="theme-color" content="#043b3d"><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23043b3d'/%3E%3Ctext x='4' y='23' font-size='20' font-family='Arial' font-weight='bold' fill='%2325e6b6'%3Edp%3C/text%3E%3C/svg%3E"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="mobile.css"></head>
-<body><header class="nav"><a class="brand" href="#" aria-label="Digital Pro, inicio"><img src="assets/logo.jpeg" alt="Digital Pro — Soluciones digitales" width="1536" height="1024"></a><a class="nav-contact" href="https://wa.me/59179352293" target="_blank" rel="noopener">WhatsApp</a></header>
-<main>
-<section id="trabajos" class="portfolio"><div class="section-head"><p class="eyebrow">NUESTRO TRABAJO</p><h1>Encuentra tu <span>invitación.</span></h1><p>Toca un diseño para ver la invitación completa.</p></div><div class="filters" role="group" aria-label="Filtrar invitaciones"></div><div id="gallery" class="gallery"></div><p id="count" class="count" aria-live="polite"></p></section>
-<section class="closing"><p class="eyebrow">HAGAMOS REALIDAD TU IDEA</p><h2>¿Cuál te gustó?</h2><p>Cuéntanos tu idea y creamos una invitación para ti.</p><a class="button primary" href="https://wa.me/59179352293?text=Hola%20Digital%20Pro%2C%20me%20gustar%C3%ADa%20cotizar%20un%20proyecto." target="_blank" rel="noopener">Cotiza por WhatsApp</a><a class="phone" href="tel:+59179352293">+591 79352293</a></section><section class="business"><p class="eyebrow">TAMBIÉN PARA TU EMPRESA</p><h2>Soluciones digitales a tu medida.</h2><p>¿Tienes un proyecto para tu negocio? Conversemos.</p><a class="button outline" href="https://wa.me/59179352293?text=Hola%20Digital%20Pro%2C%20busco%20una%20soluci%C3%B3n%20digital%20para%20mi%20empresa." target="_blank" rel="noopener">Consultar un proyecto</a></section></main><footer><span>Digital Pro · Soluciones digitales</span><span>Ideas con propósito. Experiencias para compartir.</span></footer><div class="mobile-contact"><span>¿Una invitación para ti?</span><a href="https://wa.me/59179352293?text=Hola%20Digital%20Pro%2C%20quiero%20cotizar%20una%20invitaci%C3%B3n." target="_blank" rel="noopener">Cotizar por WhatsApp</a></div><script src="app.js"></script></body></html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Digital Pro | Invitaciones digitales con música y animación</title>
+<meta name="description" content="Invitaciones digitales para bodas, XV años, bautizos, cumpleaños y graduaciones. Abre los diseños y pide el tuyo por WhatsApp.">
+<meta name="theme-color" content="#00574f">
+<link rel="canonical" href="https://digitalpro-invitaciones.github.io/DIGITAL-PRO/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_BO">
+<meta property="og:url" content="https://digitalpro-invitaciones.github.io/DIGITAL-PRO/">
+<meta property="og:title" content="Digital Pro | Invitaciones digitales">
+<meta property="og:description" content="Bodas, XV años, bautizos, cumpleaños y más. Abre los diseños y elige el tuyo.">
+<meta property="og:image" content="https://digitalpro-invitaciones.github.io/DIGITAL-PRO/assets/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/logo-marca.webp" type="image/webp">
+<link rel="preload" href="assets/fuentes/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="barra">
+  <a class="marca" href="#inicio" aria-label="Digital Pro, ir al inicio">
+    <img src="assets/logo-marca.webp" alt="" width="184" height="178">
+    <img src="assets/logo-texto.webp" alt="Digital Pro, soluciones digitales" width="480" height="140">
+  </a>
+  <a class="boton boton-tinta" data-wa="Hola Digital Pro, quiero cotizar una invitación." href="https://wa.me/59179352293" target="_blank" rel="noopener">Cotizar</a>
+</header>
 
+<main id="inicio">
+  <section class="portada">
+    <div class="portada-texto">
+      <h1>Invitaciones digitales con <span>tu historia,</span> <span>tu música</span> y <span>tu estilo</span></h1>
+      <p>Toca un diseño y ábrelo tal como lo verán tus invitados.</p>
+      <a class="boton boton-claro" href="#disenos">Ver los diseños</a>
+    </div>
+    <div class="abanico" id="abanico"></div>
+  </section>
 
+  <section class="disenos" id="disenos">
+    <h2>Encuentra tu invitación</h2>
+    <div class="filtros" id="filtros" role="group" aria-label="Filtrar por ocasión"></div>
+    <div id="galeria" aria-live="polite"></div>
+    <noscript><p>Para ver los diseños activa JavaScript en tu navegador, o escríbenos por WhatsApp al +591 79352293.</p></noscript>
+  </section>
 
+  <section class="incluye">
+    <h2>Lo que puede llevar tu invitación</h2>
+    <dl>
+      <div><dt>Tu canción</dt><dd>Suena al abrirla y cada invitado puede pausarla.</dd></div>
+      <div><dt>Cuenta regresiva</dt><dd>Los días y las horas que faltan para tu evento.</dd></div>
+      <div><dt>Cómo llegar</dt><dd>Un botón que abre la ubicación en el mapa.</dd></div>
+      <div><dt>Confirmación</dt><dd>Tus invitados te responden por WhatsApp.</dd></div>
+      <div><dt>Tus fotos</dt><dd>En la portada o en una galería para recorrer.</dd></div>
+      <div><dt>Fecha guardada</dt><dd>El evento pasa al calendario del celular.</dd></div>
+    </dl>
+  </section>
+
+  <section class="cierre">
+    <div>
+      <h2>¿Cuál te gustó?</h2>
+      <p>Cuéntanos qué celebras y para cuándo. Creamos una invitación para ti.</p>
+    </div>
+    <div class="cierre-acciones">
+      <a class="boton boton-claro" data-wa="Hola Digital Pro, quiero cotizar una invitación." href="https://wa.me/59179352293" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+      <a class="telefono" href="tel:+59179352293">+591 79352293</a>
+    </div>
+  </section>
+
+  <section class="empresa">
+    <p><strong>También trabajamos con empresas.</strong> Si necesitas una solución digital para tu negocio, conversemos.</p>
+    <a class="enlace" data-wa="Hola Digital Pro, busco una solución digital para mi empresa." href="https://wa.me/59179352293" target="_blank" rel="noopener">Consultar un proyecto</a>
+  </section>
+</main>
+
+<footer>Digital Pro, soluciones digitales. Cochabamba, Bolivia.</footer>
+
+<dialog class="visor" id="visor" aria-labelledby="visor-nombre">
+  <div class="visor-pantalla">
+    <img id="visor-portada" alt="">
+    <div id="visor-marco"></div>
+  </div>
+  <div class="visor-info">
+    <div class="visor-datos">
+      <h2 id="visor-nombre"></h2>
+      <p id="visor-estilo"></p>
+    </div>
+    <a class="boton boton-tinta" id="visor-pedir" target="_blank" rel="noopener">Quiero una así</a>
+    <a class="enlace" id="visor-completa" target="_blank" rel="noopener">Abrir en otra pestaña</a>
+    <div class="visor-pasar">
+      <button type="button" id="visor-antes">Anterior</button>
+      <button type="button" id="visor-despues">Siguiente</button>
+    </div>
+  </div>
+  <button type="button" class="visor-cerrar" id="visor-cerrar" aria-label="Cerrar"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+</dialog>
+
+<script src="datos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

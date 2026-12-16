@@ -1,21 +1,21 @@
-DIGITAL PRO — TARJETA VIRTUAL
+DIGITAL PRO: PORTAFOLIO DE INVITACIONES
 
-Esta versión incluye 16 invitaciones. Se retiró SORPRESA.
+AGREGAR UNA INVITACIÓN
+1. Guarda su portada (captura vertical de 480 x 935, .webp) en assets/portadas.
+2. En datos.js copia una línea de la lista y cambia id, ruta, nombre, tipo y estilo.
+   El id debe ser igual al nombre del archivo de portada.
+Los filtros y los contadores se actualizan solos.
 
-PARA SUBIR A GITHUB
-1. Descomprime el ZIP.
-2. Sube index.html, style.css, mobile.css, app.js, .nojekyll y la carpeta assets a la raíz de tu repositorio. Conserva la carpeta assets con todas sus imágenes.
-3. Activa GitHub Pages para publicar desde la rama que contiene los archivos y la carpeta raíz.
-4. Abre el enlace que GitHub Pages te proporcione.
+OCULTAR UNA INVITACIÓN
+En datos.js agrega  oculta: true  al final de su línea.
 
-No requiere instalación ni compilación. También puedes abrir index.html en tu navegador para revisar la tarjeta.
+ENLACE DIRECTO A UN DISEÑO
+https://digitalpro-invitaciones.github.io/DIGITAL-PRO/#/gloria
+(cambia "gloria" por el id de la invitación)
 
-CONTACTO
-WhatsApp: +591 79352293
-
-EDICIÓN
-app.js: nombres, categorías y enlaces de invitaciones.
-index.html: textos y contacto.
-style.css y mobile.css: colores y diseño adaptable a celulares.
-assets: logo e imágenes.
-
+ARCHIVOS
+datos.js      invitaciones, ocasiones, diseños destacados y número de WhatsApp
+index.html    textos
+style.css     colores y diseño
+app.js        filtros y visor
+JULIETTE      invitación de Juliette (no borrar)
