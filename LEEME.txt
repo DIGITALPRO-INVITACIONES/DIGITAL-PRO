@@ -19,3 +19,7 @@ index.html    textos
 style.css     colores y diseño
 app.js        filtros y visor
 JULIETTE      invitación de Juliette (no borrar)
+
+AL CAMBIAR datos.js, style.css O app.js
+En index.html cambia el número ?v=20261216 por la fecha del día. Así los
+navegadores de tus clientes cargan la versión nueva y no la guardada.
